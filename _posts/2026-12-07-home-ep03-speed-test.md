@@ -197,7 +197,7 @@ description: 속도 측정의 세 숫자, Mbps를 MB/s로 바꾸는 법, 랜선�
 
 ## 다음 편
 
-- 우리 집 인터넷 해결사 EP.04 — 2.4GHz vs 5GHz vs 6GHz, 뭘 골라야? (발행 예정)
+- [우리 집 인터넷 해결사 EP.04 — 2.4GHz vs 5GHz vs 6GHz, 뭘 골라야?](/posts/home-ep04-wifi-bands/)
   와이파이 이름 뒤에 붙은 5G, 그리고 새로 나온 6기가헤르츠까지 정리해 봐요.
 
 - 시리즈 전체 목록: [우리 집 인터넷 해결사](/categories/우리-집-인터넷-해결사/)
