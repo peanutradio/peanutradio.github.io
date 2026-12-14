@@ -4,6 +4,7 @@ date: 2026-10-24 06:51:00 +0900
 categories: [IT News]
 tags: [copilot-studio, copilot, ai-agent, governance, microsoft-365]
 description: Copilot Studio가 Copilot Chat 에이전트용 토픽·연결된 에이전트·평가·모니터링·환경별 배포를 10월 26일 GA로 낸다. 운영자가 챙길 점을 정리했다.
+noindex: true  # 2026-12-14 애드센스 대응: 짧은 소식 글 색인 제외
 ---
 
 > 이 글은 Microsoft 365 Message Center 공지 MC1518233(2026-10-21 게시)을 읽고 정리·재구성한 것입니다. 공식 Learn 문서가 아니라 Message Center 미러 페이지를 읽었으므로, 세부 동작은 발행 시점의 공식 문서로 다시 확인해 주세요.

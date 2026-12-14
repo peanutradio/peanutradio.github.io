@@ -4,6 +4,7 @@ date: 2026-10-22 06:51:00 +0900
 categories: [IT News]
 tags: [devops, copilot, security, ai-agent]
 description: Azure DevOps의 Copilot Autofix가 코딩 에이전트 기반으로 바뀌어 의존성 취약점과 서드파티 스캔 알림까지 수정 PR을 만든다. 제한 프리뷰 단계의 변화를 정리했다.
+noindex: true  # 2026-12-14 애드센스 대응: 짧은 소식 글 색인 제외
 ---
 
 > 이 글은 Azure DevOps 블로그의 「Introducing agentic Autofix for code and dependencies」(2026-10-21)를 읽고 정리·재구성한 것입니다. 직접 실행해 본 기록이 아니라 발표 내용을 읽은 정리입니다.

@@ -4,6 +4,7 @@ date: 2026-10-23 06:51:00 +0900
 categories: [IT News]
 tags: [microsoft-365, mcp, azure]
 description: SharePoint Embedded가 앱·테넌트당 분당 12,000 RU 한도, 최소 권한 가이드, 코딩 에이전트용 MCP 서버(프리뷰)를 정리했다. 운영 전 확인할 점을 짚는다.
+noindex: true  # 2026-12-14 애드센스 대응: 짧은 소식 글 색인 제외
 ---
 
 > 이 글은 Microsoft 365 Developer Blog의 "Develop enterprise-grade apps with SharePoint Embedded"(2026-10-22, Steve Pucelik)를 읽고 정리·재구성한 것입니다. 한도 값은 원문이 "게시 시점" 기준이라고 밝힌 것이며, 제가 직접 실행해 확인한 것은 아닙니다.

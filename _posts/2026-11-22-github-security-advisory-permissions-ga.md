@@ -4,6 +4,7 @@ date: 2026-11-22 06:51:00 +0900
 categories: [IT News]
 tags: [github, security, governance, devops]
 description: 커스텀 저장소 역할에 보안 권고 권한 4종이 GA로 추가됐다. 저장소 관리자 없이 권고를 다루게 되는 대신 남는 한계와 점검할 것을 정리했다.
+noindex: true  # 2026-12-14 애드센스 대응: 짧은 소식 글 색인 제외
 ---
 
 > 이 글은 GitHub Changelog의 "Security advisory permissions are now generally available"(2026-11-20) 발표를 읽고 정리·재구성한 것이다.

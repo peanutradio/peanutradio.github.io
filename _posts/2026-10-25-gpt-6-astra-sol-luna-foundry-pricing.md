@@ -4,6 +4,7 @@ date: 2026-10-25 06:49:00 +0900
 categories: [IT News]
 tags: [llm, foundry, cost]
 description: Microsoft Foundry에 올라온 GPT-6 Astra, Sol, Luna의 역할과 100만 토큰당 단가, 배포 옵션을 정리하고 모델을 나눠 쓰는 기준을 해석했다.
+noindex: true  # 2026-12-14 애드센스 대응: 짧은 소식 글 색인 제외
 ---
 
 > 이 글은 Microsoft Azure 블로그의 "GPT-6 Astra, Sol, and Luna for production agents in Microsoft Foundry"(9/22)를 읽고 정리·재구성한 것입니다. 해석 부분은 제 의견이며 직접 배포해 본 기록이 아닙니다.

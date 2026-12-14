@@ -4,6 +4,7 @@ date: 2026-10-21 06:49:00 +0900
 categories: [IT News]
 tags: [devops, copilot, ai-agent]
 description: Azure DevOps 플러그인이 Copilot Chat·Cowork·Code에 들어왔다. 설치는 두 단계지만 GA 여부와 권한 요건은 글에 없어 도입 전 확인이 필요하다.
+noindex: true  # 2026-12-14 애드센스 대응: 짧은 소식 글 색인 제외
 ---
 
 > 이 글은 Azure DevOps 블로그의 "Azure DevOps available in Microsoft Copilot"(2026-10-20, Dan Hellem)을 읽고 정리·재구성한 것입니다.

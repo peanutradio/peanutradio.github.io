@@ -2,6 +2,8 @@
 {%- assign noindex = false -%}
 {%- if page.layout == 'tag' -%}{%- assign noindex = true -%}{%- endif -%}
 {%- if paginator.page > 1 -%}{%- assign noindex = true -%}{%- endif -%}
+{%- comment -%} 2026-12-14 애드센스 2차 불승인(가치 낮은 콘텐츠) 대응: 짧은 소식 글은 front matter noindex: true {%- endcomment -%}
+{%- if page.noindex -%}{%- assign noindex = true -%}{%- endif -%}
 {%- if noindex -%}
 <meta name="robots" content="noindex, follow">
 {%- endif -%}

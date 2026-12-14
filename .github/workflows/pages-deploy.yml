@@ -71,3 +71,14 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
+
+      # 2026-12-14: 배포는 성공인데 ads.txt·favicon 등 일부 파일이 0바이트로 나간 적이 있다(애드센스 확인 파일).
+      # 라이브에서 비어 있으면 실패로 표시 → GitHub 실패 메일 → mailwatch가 잡는다. 고치는 법: 워크플로 다시 실행.
+      - name: Verify live ads.txt
+        run: |
+          sleep 45
+          for p in ads.txt robots.txt; do
+            n=$(curl -s "${{ steps.deployment.outputs.page_url }}$p?v=$GITHUB_RUN_ID" | wc -c)
+            echo "$p $n bytes"
+            [ "$n" -gt 0 ] || { echo "::error::$p is empty on the live site"; exit 1; }
+          done

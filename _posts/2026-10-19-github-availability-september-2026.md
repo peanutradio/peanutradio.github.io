@@ -4,6 +4,7 @@ date: 2026-10-19 06:51:00 +0900
 categories: [IT News]
 tags: [github, devops, copilot, azure]
 description: GitHub이 9월 장애 두 건과 Azure 이전 진행 상황을 공개했다. 원인과 재발 방지책, 그리고 팀이 가져갈 점검 항목을 정리했다.
+noindex: true  # 2026-12-14 애드센스 대응: 짧은 소식 글 색인 제외
 ---
 
 > 이 글은 GitHub의 "GitHub availability report: September 2026"(2026-10-14)을 읽고 정리·재구성한 것입니다. 수치는 원문 값이고, 해석은 따로 표시했습니다.

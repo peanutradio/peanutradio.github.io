@@ -4,6 +4,7 @@ date: 2026-10-25 06:51:00 +0900
 categories: [IT News]
 tags: [claude, llm, security]
 description: Anthropic이 증류 공격 방어책을 공개했다. 추론 기록 접근 제한과 차단 요청 과금 등 API를 쓰는 조직이 알아야 할 변화를 정리했다.
+noindex: true  # 2026-12-14 애드센스 대응: 짧은 소식 글 색인 제외
 ---
 
 > 이 글은 Anthropic의 "Strengthening our defenses against distillation attacks"(10/12)를 읽고 정리·재구성한 것입니다. 수치는 모두 Anthropic의 자체 발표이며 제가 검증한 것이 아닙니다.

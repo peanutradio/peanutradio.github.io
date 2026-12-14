@@ -4,6 +4,7 @@ date: 2026-10-21 06:51:00 +0900
 categories: [IT News]
 tags: [azure, foundry, security]
 description: MS가 Sovereign Cloud를 통제 수준의 연속선으로 정리했다. 외부 키 관리 GA, Foundry Local GA 예고 등 항목을 상태별로 구분해 읽는다.
+noindex: true  # 2026-12-14 애드센스 대응: 짧은 소식 글 색인 제외
 ---
 
 > 이 글은 Official Microsoft Blog의 "Advancing digital sovereignty with greater control and choice"(2026-10-20, Douglas Phillips)를 읽고 정리·재구성한 것입니다.

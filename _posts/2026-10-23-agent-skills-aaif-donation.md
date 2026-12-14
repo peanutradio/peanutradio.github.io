@@ -4,6 +4,7 @@ date: 2026-10-23 06:49:00 +0900
 categories: [IT News]
 tags: [ai-agent, claude]
 description: Anthropic이 Agent Skills 표준을 Agentic AI Foundation에 기증했다. SKILL.md 폴더 형식이 도구를 넘나드는 공용 포맷이 된다는 뜻과 운영자가 확인할 점을 정리했다.
+noindex: true  # 2026-12-14 애드센스 대응: 짧은 소식 글 색인 제외
 ---
 
 > 이 글은 Anthropic의 "Donating Agent Skills to the Agentic AI Foundation"(2026-10-22) 발표를 읽고 정리·재구성한 것입니다. 수치는 모두 Anthropic이 밝힌 값이며 제가 따로 검증하지 않았습니다.

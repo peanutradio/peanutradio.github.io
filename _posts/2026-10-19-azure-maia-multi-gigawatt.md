@@ -4,6 +4,7 @@ date: 2026-10-19 06:49:00 +0900
 categories: [IT News]
 tags: [azure, foundry, copilot]
 description: 마이크로소프트가 자체 AI 칩 Maia 200을 가동 중이고 Maia 300을 2027년에 투입한다고 밝혔다. 발표 내용과 운영자가 지켜볼 점을 정리했다.
+noindex: true  # 2026-12-14 애드센스 대응: 짧은 소식 글 색인 제외
 ---
 
 > 이 글은 Scott Guthrie의 Official Microsoft Blog 발표(2026-10-12)를 읽고 정리·재구성한 것입니다. 수치는 모두 원문이 밝힌 값이며, 해석은 따로 표시했습니다.
