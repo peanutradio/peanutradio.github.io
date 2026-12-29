@@ -65,7 +65,7 @@ Adaptive Card는 안전하지만 표현이 정해져 있습니다. 지도, 슬�
 
 ### MCP Apps 표준이라는 선택
 
-기존에 다른 호스트용으로 만든 MCP App UI를 그대로 가져올 수 있다는 점이 실무에서 가장 크게 작용할 것 같습니다. MCP 서버 한 벌에 UI까지 얹어 두면 호스트마다 화면을 다시 만들 필요가 줄어듭니다. MCP 자체의 개념은 [MCP와 API](/posts/mcp-vs-api/)에서, Copilot Studio에 MCP 서버를 연결하는 방식은 [Copilot Studio에 MCP 서버 붙이기](/posts/copilot-studio-connect-mcp-server-guide/)에서 정리했습니다. 이번 발표는 그 연결 위에 "화면"이 올라가는 변화로 읽힙니다.
+기존에 다른 호스트용으로 만든 MCP App UI를 그대로 가져올 수 있다는 점이 실무에서 가장 크게 작용할 것 같습니다. MCP 서버 한 벌에 UI까지 얹어 두면 호스트마다 화면을 다시 만들 필요가 줄어듭니다. MCP 자체의 개념은 [MCP와 API](/posts/mcp-vs-api/)에서, Copilot Studio에 MCP 서버를 연결하는 방식은 [Copilot Studio에 MCP 서버 붙이기](/posts/copilot-studio-mcp-onboarding-wizard-guide/)에서 정리했습니다. 이번 발표는 그 연결 위에 "화면"이 올라가는 변화로 읽힙니다.
 
 ### 보안 모델은 가져가되 빈칸을 확인해야 한다
 

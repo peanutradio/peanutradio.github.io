@@ -127,7 +127,7 @@ Word·PDF·웹 페이지 지식 소스의 하이퍼링크는 응답에서 일반
 - 사용자 정의 엔터티가 필요한 입력은 질문 노드로 처리했는가
 - Multiple Topics Matched 주제를 테스트 중 꺼 두었는가
 - **Conversation Start** 주제에 AI 생성 내용 고지를 넣었는가(문서 권고)
-- MCP 도구를 쓴다면 지침에 대상 데이터·필드를 적었는가. MCP 연결 자체는 [MCP 서버 붙이기](/posts/copilot-studio-connect-mcp-server-guide/)를 참고
+- MCP 도구를 쓴다면 지침에 대상 데이터·필드를 적었는가. MCP 연결 자체는 [MCP 서버 붙이기](/posts/copilot-studio-mcp-onboarding-wizard-guide/)를 참고
 
 문서의 해당 페이지에는 라이선스·과금 설명이 없습니다. 크레딧 소모나 모델 비용은 별도 문서에서 확인해야 합니다.
 

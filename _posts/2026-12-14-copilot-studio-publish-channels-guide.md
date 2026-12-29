@@ -128,10 +128,10 @@ Teams의 고객 만족도 설문은 Adaptive card가 아니라 텍스트다. 웹
 - 첨부 파일 처리가 필요한 시나리오를 텍스트 전용 한계와 대조했는가
 - 데이터 정책과 Agent access channels 때문에 막히는 채널이 있는가
 
-외부 도구를 연결하는 에이전트라면 [MCP 서버 연결 방식과 인증 고르는 법](/posts/copilot-studio-connect-mcp-server-guide/)도 함께 보면 좋다.
+외부 도구를 연결하는 에이전트라면 [MCP 서버 연결 방식과 인증 고르는 법](/posts/copilot-studio-mcp-onboarding-wizard-guide/)도 함께 보면 좋다.
 
 ## 참고
 
 - Microsoft Learn, Key concepts - Publish and deploy your agent: <https://learn.microsoft.com/en-us/microsoft-copilot-studio/publication-fundamentals-publish-channels>
 - Microsoft Learn, 사용자 인증 구성: <https://learn.microsoft.com/en-us/microsoft-copilot-studio/configuration-end-user-authentication>
-- 이 블로그, [Copilot Studio에 MCP 서버 붙이기](/posts/copilot-studio-connect-mcp-server-guide/)
+- 이 블로그, [Copilot Studio에 MCP 서버 붙이기](/posts/copilot-studio-mcp-onboarding-wizard-guide/)
