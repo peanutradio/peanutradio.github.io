@@ -3,7 +3,9 @@ theme: jekyll-theme-chirpy
 lang: ko
 timezone: Asia/Seoul
 
-title: Daniel Park
+title: Peanut Radio AI          # 브라우저 탭·검색 결과 제목에 붙는 사이트 이름 (2026-12-29 Daniel Park → Peanut Radio AI)
+home_title: Peanut Radio AI | Azure·Copilot Studio 에이전트 실습   # 홈 검색 제목
+sidebar_title: Daniel Park      # 왼쪽 메뉴에 보이는 이름
 tagline: AI 에이전트를 만들며 남기는 기록 · Azure · Copilot Studio · AI Foundry
 
 description: >-
@@ -40,7 +42,7 @@ cdn:
 
 avatar: /assets/img/avatar.png
 
-social_preview_image:
+social_preview_image: /assets/img/og/default.png   # 게시판별 그림은 _data/categories.yml 의 og
 
 toc: true
 

@@ -1,0 +1,24 @@
+<!-- 글 끝 안내: 관련 영상 · 유튜브 구독 · 크몽 서비스 (내용은 _data/next_steps.yml) -->
+{%- assign _sub = page.categories[1] -%}
+{%- assign _top = page.categories[0] -%}
+{%- assign ns = site.data.next_steps[_sub] | default: site.data.next_steps[_top] | default: site.data.next_steps.default -%}
+<aside class="next-steps" aria-label="이어서 보기">
+  <p class="next-steps-title">이어서 보기</p>
+  <ul>
+    <li>
+      <a href="https://www.youtube.com/playlist?list={{ ns.video.list }}" target="_blank" rel="noopener">
+        <span class="ns-kind">영상 강의</span><span class="ns-name">{{ ns.video.title }}</span>
+      </a>
+    </li>
+    <li>
+      <a href="https://www.youtube.com/@PeanutRadioAI?sub_confirmation=1" target="_blank" rel="noopener">
+        <span class="ns-kind">유튜브 구독</span><span class="ns-name">Peanut Radio AI</span>
+      </a>
+    </li>
+    <li>
+      <a href="{{ ns.service.url }}" target="_blank" rel="noopener">
+        <span class="ns-kind">직접 하는 서비스 · 크몽</span><span class="ns-name">{{ ns.service.title }}</span>
+      </a>
+    </li>
+  </ul>
+</aside>

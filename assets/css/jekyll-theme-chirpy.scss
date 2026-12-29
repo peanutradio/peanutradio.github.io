@@ -2180,3 +2180,53 @@ section.dash-stats {
     background-size: 100% 10px;
   }
 }
+
+/* 2026-12-29 글 끝 안내 상자 (_includes/next-steps.html) */
+.next-steps {
+  margin: 2.5rem 0.25rem 1rem;
+  padding: 1.1rem 1.2rem 1.2rem;
+  border: 2px solid var(--main-border-color);
+  border-radius: 14px;
+
+  .next-steps-title {
+    margin: 0 0 0.75rem;
+    font-weight: 700;
+    color: var(--heading-color);
+  }
+
+  ul {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0.75rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  a {
+    display: flex;
+    flex-direction: column;
+    gap: 0.2rem;
+    height: 100%;
+    padding: 0.7rem 0.85rem;
+    border: 2px solid var(--main-border-color);
+    border-radius: 10px;
+    text-decoration: none;
+
+    &:hover,
+    &:focus-visible {
+      background: #ffd400;
+      text-decoration: none;
+
+      .ns-kind,
+      .ns-name { color: #111111; }
+    }
+  }
+
+  .ns-kind { font-size: 0.8rem; color: var(--text-muted-color); }
+  .ns-name { font-weight: 600; line-height: 1.4; color: var(--heading-color); word-break: keep-all; }
+
+  @media (max-width: 767px) {
+    ul { grid-template-columns: 1fr; }
+  }
+}

@@ -1,0 +1,42 @@
+# 글 끝 안내 상자 (2026-12-29 사용자 승인, 플랫폼 미션 1회차 3번)
+# 찾는 순서: 2단계 카테고리(시리즈) → 최상위 카테고리 → default
+default:
+  video: { title: "AI 에이전트 기초", list: PLG_THLRZxcfU }
+  service: { title: "PEANUT LAB 서비스 전체", url: "https://kmong.com/@PEANUTLAB" }
+IT News:
+  video: { title: "AI 에이전트 기초", list: PLG_THLRZxcfU }
+  service: { title: "출처를 보여주는 사내문서 챗봇", url: "https://kmong.com/gig/904611" }
+AI Agent:
+  video: { title: "AI 에이전트 기초", list: PLG_THLRZxcfU }
+  service: { title: "출처를 보여주는 사내문서 챗봇", url: "https://kmong.com/gig/904611" }
+Azure AI:
+  video: { title: "AI 에이전트 실전", list: PLOes6VJrPpAU }
+  service: { title: "Azure 배포·운영 대행", url: "https://kmong.com/gig/846004" }
+Copilot Studio:
+  video: { title: "AI 에이전트 실전", list: PLOes6VJrPpAU }
+  service: { title: "출처를 보여주는 사내문서 챗봇", url: "https://kmong.com/gig/904611" }
+Dev Notes:
+  video: { title: "AI 에이전트 실전", list: PLOes6VJrPpAU }
+  service: { title: "Azure 배포·운영 대행", url: "https://kmong.com/gig/846004" }
+Power Platform:
+  video: { title: "AI 에이전트 실전", list: PLOes6VJrPpAU }
+  service: { title: "Power Automate 업무 자동화", url: "https://kmong.com/gig/845989" }
+네트워크 기초: &net
+  video: { title: "네트워크 기초", list: PLXk7eX-lR6ys }
+  service: { title: "PEANUT LAB 서비스 전체", url: "https://kmong.com/@PEANUTLAB" }
+네트워크 입문: *net
+우리 집 인터넷 해결사:
+  video: { title: "우리 집 인터넷 해결사", list: PLal6KLO_znWs }
+  service: { title: "PEANUT LAB 서비스 전체", url: "https://kmong.com/@PEANUTLAB" }
+클라라 운영일지:
+  video: { title: "클라라 운영일지", list: PLTxjsNZar6Ug }
+  service: { title: "매출·주문 아침 알림 봇", url: "https://kmong.com/gig/845985" }
+AI 에이전트 실전:
+  video: { title: "AI 에이전트 실전", list: PLOes6VJrPpAU }
+  service: { title: "출처를 보여주는 사내문서 챗봇", url: "https://kmong.com/gig/904611" }
+LightRAG:
+  video: { title: "LightRAG 개념 이해", list: PLTrQtRmfZmLY }
+  service: { title: "출처를 보여주는 사내문서 챗봇", url: "https://kmong.com/gig/904611" }
+"5분 신기술 — Microsoft AI 편":
+  video: { title: "5분 신기술 — Microsoft AI", list: PLFoJHdd1go88 }
+  service: { title: "출처를 보여주는 사내문서 챗봇", url: "https://kmong.com/gig/904611" }

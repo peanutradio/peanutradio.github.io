@@ -3,34 +3,40 @@
 # 새 최상위 카테고리는 사용자 승인 없이 추가하지 않는다 (CLAUDE.md §1).
 
 - name: IT News
+  og: /assets/img/og/it-news.png
   emoji: "📰"
   icon: far fa-newspaper
   desc: MS·GitHub·AI 업계 소식 재구성
   news: true   # 2026-10-09 사용자 요청: IT 뉴스는 위로 따로 빼고, 나머지는 '주제별 기록' 묶음으로
 
 - name: AI Agent
+  og: /assets/img/og/ai-agent.png
   emoji: "🤖"
   icon: fas fa-robot
   desc: MCP·A2A·멀티에이전트 설계 패턴
 
 - name: Azure AI
+  og: /assets/img/og/azure-ai.png
   emoji: "☁️"
   icon: fas fa-cloud
   desc: Microsoft Foundry·Azure OpenAI·AI Search·RAG
 
 - name: Copilot Studio
+  og: /assets/img/og/copilot-studio.png
   emoji: "🧩"
   icon: fas fa-puzzle-piece
   desc: 로우코드 에이전트·M365 Copilot 확장
 
 
 - name: Dev Notes
+  og: /assets/img/og/dev-notes.png
   emoji: "📝"
   icon: fas fa-terminal
   desc: 트러블슈팅·환경 설정·직접 해 본 핸즈온
 
 # 2026-10-09 사용자 승인. 2단계 카테고리 [Video Lectures, 시리즈명] 으로 시리즈를 나눈다.
 - name: Video Lectures
+  og: /assets/img/og/video-lectures.png
   emoji: "🎬"
   label: 영상 강의
   icon: fas fa-play-circle
@@ -39,6 +45,7 @@
 
 # 2026-11-19 사용자 승인. 2단계 카테고리 [Study Notes, 주제] — 공부하며 정리한 개념 노트. 회사·고객 정보는 넣지 않는다.
 - name: Study Notes
+  og: /assets/img/og/study-notes.png
   emoji: "📚"
   label: 공부 노트
   icon: fas fa-book
