@@ -1,6 +1,6 @@
 # 이 블로그에 글을 쓸 때 지켜야 할 것
 
-> peanutradio.github.io — 박찬후(Daniel Park)의 기술 블로그.
+> peanutradio.com — 박찬후(Daniel Park)의 기술 블로그.
 > **이 파일 하나만 읽으면 어느 기기에서든 글을 쓰고 발행할 수 있다.**
 > 어떤 환경(Claude Code / Claude Desktop / 웹)에서 작업하든 이 규칙을 따른다.
 
@@ -13,7 +13,7 @@ Microsoft 생태계 위에서 **AI 에이전트를 직접 만드는** 사람의 
 
 | 항목 | 값 |
 |---|---|
-| URL | https://peanutradio.github.io/ |
+| URL | https://peanutradio.com/ |
 | 엔진 | Jekyll + `jekyll-theme-chirpy` ~> 7.5 |
 | 배포 | `main` push → GitHub Actions → GitHub Pages (약 1~2분) |
 | 글 경로 | `_posts/YYYY-MM-DD-{영문-slug}.md` |
@@ -100,7 +100,7 @@ git add _posts/... && git commit && git push origin main
 
 ```bash
 gh run list --limit 1                                  # Actions 성공?
-curl -sI https://peanutradio.github.io/posts/{slug}/   # 200?
+curl -sI https://peanutradio.com/posts/{slug}/   # 200?
 ```
 
 Actions를 못 쓰는 환경이라면 브라우저로 저장소 Actions 탭과 실제 URL을 직접 확인한다.
